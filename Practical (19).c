@@ -1,3 +1,4 @@
+// Program to Check Whether a Number is Palindrome or Not Using While Loop
 #include <stdio.h>
 
 int main() {
