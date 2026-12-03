@@ -1,3 +1,4 @@
+// Program to Check Whether a Matrix is Symmetric or Not
 #include <stdio.h>
 
 int main()
