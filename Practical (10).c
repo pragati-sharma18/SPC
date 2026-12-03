@@ -1,3 +1,4 @@
+// Program to Demonstrate Mathematical Functions Such as Square Root, Ceiling, Floor, and Power in C
 #include <stdio.h>
 #include <math.h>
 
