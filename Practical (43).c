@@ -1,3 +1,4 @@
+// Program to Find the Transpose of a Matrix Using Two-Dimensional Arrays
 #include <stdio.h>
 
 int main()
