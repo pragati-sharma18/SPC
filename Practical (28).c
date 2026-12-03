@@ -1,3 +1,4 @@
+// Program to Count Pythagorean Triplets Up to N Using Nested Loops
 #include <stdio.h>
 int main()
 {
