@@ -1,3 +1,4 @@
+// Program to Demonstrate Left Shift and Bitwise OR Operators in C
 #include<stdio.h>
 int main(){
     int a=23;
