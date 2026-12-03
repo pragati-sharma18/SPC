@@ -1,3 +1,4 @@
+// Program to Print an Inverted Right-Aligned Half Pyramid Star Pattern Using Nested For Loops
 #include<stdio.h>
 int main()
 {
