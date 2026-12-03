@@ -1,3 +1,4 @@
+// Program to Remove Consecutive Duplicate Elements from an Array
 #include <stdio.h>
 int main()
 {
