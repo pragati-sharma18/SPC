@@ -1,23 +1,31 @@
-#include<stdio.h>
-void main()
+// Program to Check Whether a Number Is a Strong Number or Not
+#include <stdio.h>
+
+int main()
 {
-    int a,b,c;
-    printf("Enter the number ");
-    scanf("%d%d%d",&a,&b,&c);
-    if(a>b){
-        if(a>c){
-            printf("Ais largest");
-        }
-        else{
-            printf("c is largest");
-        }
+    int n, original, digit, fact, sum = 0, i;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    original = n;
+
+    while(n > 0)
+    {
+        digit = n % 10;
+        fact = 1;
+
+        for(i = 1; i <= digit; i++)
+            fact = fact * i;
+
+        sum = sum + fact;
+        n = n / 10;
     }
-    else id(b>a){
-        if(b>c){
-            printf("B is largest");
-    }
-    else{
-        printf(" C is largest");
-    }
-    }
+
+    if(sum == original)
+        printf("Strong Number");
+    else
+        printf("Not a Strong Number");
+
+    return 0;
 }
