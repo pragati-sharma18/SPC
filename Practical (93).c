@@ -1,3 +1,4 @@
+// Program to Print a Diamond Star Pattern Using Nested For Loops
 #include <stdio.h>
 
 int main()
