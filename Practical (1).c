@@ -1,3 +1,4 @@
+// Program to Print an Inverted Right-Angled Triangle Star Pattern Using Nested For Loops
 #include <stdio.h>
 
 int main() {
