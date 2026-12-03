@@ -1,3 +1,4 @@
+// Program to Merge Two Arrays into a Third Array
 #include <stdio.h>
 
 int main()
