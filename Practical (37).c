@@ -1,3 +1,4 @@
+// Program to Check Whether a String is Palindrome or Not
 #include <stdio.h>
 #include <string.h>
 
