@@ -1,3 +1,4 @@
+// Program to Determine Contestant Qualification Status Based on Problems Solved, Completion Time and Penalties
 #include <stdio.h>
 
 int main() {
