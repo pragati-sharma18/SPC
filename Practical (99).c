@@ -1,3 +1,4 @@
+// Program to Search an Element in an Array Using Linear Search
 #include <stdio.h>
 int main()
 {
