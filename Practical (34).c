@@ -1,3 +1,4 @@
+// Program to Count the Frequency of Each Element in an Array
 #include <stdio.h>
 
 int main()
