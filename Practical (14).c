@@ -1,3 +1,5 @@
+//Sum of Digits and Digital Root Using Recursion
+
 #include <stdio.h>
 
 long long sumOfDigits(long long n) {
