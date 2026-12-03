@@ -1,34 +1,24 @@
-#include<stdio.h>
+// Program to Calculate Electricity Bill Based on Units Consumed Using If-Else Ladder
+#include <stdio.h>
+
 int main()
 {
-    int a, b, choice;
+    int units;
+    float bill;
 
-    printf("1 Addition using '+'\n");
-    printf("2 Subtraction using '-'\n");
-    printf("3 Multiplication using '*'\n");
-    printf("4 Division using '/'\n");
-    printf("Enter two numbers\n");
-    scanf("%d%d", &a, &b);
-    printf("Enter your choice\n");
-    scanf("%d", &choice);
+    printf("Enter electricity units consumed: ");
+    scanf("%d", &units);
 
-    switch(choice)
-    {
-        case 1:
-            printf("Sum = %d\n", a + b);
-            break;
-        case 2:
-            printf("Difference = %d\n", a - b);
-            break;
-        case 3:
-            printf("Product = %d\n", a * b);
-            break;
-        case 4:
-            printf("division = %d\n", a / b);
-            break;
-        default:
-            printf("Invalid choice\n");
-    }
+    if(units <= 100)
+        bill = units * 1.5;
+    else if(units <= 200)
+        bill = 100 * 1.5 + (units - 100) * 2.5;
+    else if(units <= 300)
+        bill = 100 * 1.5 + 100 * 2.5 + (units - 200) * 4;
+    else
+        bill = 100 * 1.5 + 100 * 2.5 + 100 * 4 + (units - 300) * 5;
+
+    printf("Total Electricity Bill = Rs. %.2f\n", bill);
 
     return 0;
 }
