@@ -1,3 +1,4 @@
+// Program to Print a Pyramid Star Pattern Using Nested For Loops
 #include <stdio.h>
 int main() {
     for(int i = 1; i <= 5; i++) {
