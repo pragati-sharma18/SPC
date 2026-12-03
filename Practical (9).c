@@ -1,3 +1,4 @@
+// Program to Check Whether a Number is Prime or Not Using For Loop
 #include <stdio.h>
 
 int main() {
