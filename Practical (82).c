@@ -1,12 +1,20 @@
-#include<stdio.h>
-int main(){
-    int num, prod=1;
-    printf("enter the number");
-    scanf("%d",&num);
-    for(int i =1 ;i<=num;i++) 
-    {
-        prod*=i;
-    }
-    printf("The factorial of %d number is %d",num,prod);
+// Program to Swap Two Numbers Without Using a Third Variable
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d%d", &a, &b);
+
+    printf("Before swapping: a = %d, b = %d\n", a, b);
+
+    a = a + b;
+    b = a - b;
+    a = a - b;
+
+    printf("After swapping: a = %d, b = %d\n", a, b);
+
     return 0;
 }
