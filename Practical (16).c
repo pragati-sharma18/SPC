@@ -1,3 +1,4 @@
+// Program to Check Whether a Number is Even or Odd Using a Function
 #include <stdio.h>
 
 int isEven(int n);
