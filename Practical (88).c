@@ -1,33 +1,28 @@
-#include<Stdio.h>
+// Program to Print Pascal's Triangle Using Nested Loops
+#include <stdio.h>
+
 int main()
 {
-    int a,b,c,d,sum,per;
-    printf("enter the value of a,b,c and d\n");
-    scanf("%d%d%d%d",&a,&b<&c,&d);
-    sum=a+b+c+d;
-    per=sum/4;
-    if(per>=90)
+    int n, i, j, space, num;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
     {
-        printf("A+ grade");
+        for(space = 0; space < n-i; space++)
+            printf(" ");
+
+        num = 1;
+
+        for(j = 0; j <= i; j++)
+        {
+            printf("%d ", num);
+            num = num * (i-j) / (j+1);
+        }
+
+        printf("\n");
     }
-    else if((per>=80)&&(per<90))
-    {
-        printf("A grade");
-    }
-    else if((per>=70)&&(per<80))
-    {
-        printf("B grade");
-    }
-    else if((per>=60)&&(per<70))
-    {
-        printf("C grade");
-    }
-    else if((per>=50)&&(per<60))
-    {
-        printf("D grade");
-    }
-    else
-    {
-        printf("Reappear");
-    }
+
+    return 0;
 }
