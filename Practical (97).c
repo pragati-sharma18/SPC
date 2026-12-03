@@ -1,3 +1,4 @@
+// Program to Calculate Total, Average, Highest and Lowest Marks of Students and Perform Matrix Addition
 #include <stdio.h>
 #define N 5
 #define R 2
