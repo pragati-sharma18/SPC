@@ -1,3 +1,4 @@
+// Program to Find the Greatest Common Divisor (GCD) of Two Numbers Using Recursion
 #include <stdio.h>
 
 int gcd(int a, int b)
