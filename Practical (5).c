@@ -1,3 +1,4 @@
+// Program to Check Exam Eligibility Based on Attendance Percentage and Medical Certificate
 #include <stdio.h>
 
 int main() {
