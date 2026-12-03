@@ -1,3 +1,4 @@
+// Smart Vending Machine Simulator Using Switch Case, Nested Switch and Loops
 #include <stdio.h>
 
 int main()
