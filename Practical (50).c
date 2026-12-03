@@ -1,3 +1,4 @@
+// Program to Convert a Decimal Number into Binary Using Recursion
 #include <stdio.h>
 
 void binary(int n)
