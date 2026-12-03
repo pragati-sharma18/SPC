@@ -1,22 +1,26 @@
-#include<stdio.h>
-int main(){
-    long long  int num,rem,rev=0,n;
-    printf("enter the number");
-    scanf("%lld",&num);
-    n=num;
-    while(num>0)
+// Program to Check Whether a Number Is Automorphic or Not
+#include <stdio.h>
+
+int main()
+{
+    int n, square, temp, divisor = 1;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    square = n * n;
+    temp = n;
+
+    while(temp > 0)
     {
-     rem=num%10;
-    rev=rev*10+rem;
-    num=num/10;
+        divisor = divisor * 10;
+        temp = temp / 10;
     }
-    if(n==rev)
-    {
-        printf("number is palidrom");
-    }
+
+    if(square % divisor == n)
+        printf("Automorphic Number");
     else
-    {
-        printf("number is not palidrom");
-    }
+        printf("Not an Automorphic Number");
+
     return 0;
-    }
+}
