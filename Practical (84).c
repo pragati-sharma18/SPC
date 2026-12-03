@@ -1,3 +1,4 @@
+// Program to Find the Larger of Two Numbers Using Ternary Operator
 #include<stdio.h>
 int main()
 {
