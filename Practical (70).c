@@ -1,4 +1,4 @@
-
+// Program to Calculate the Average Marks of Five Subjects Using Float Variables
 #include<stdio.h>
 int main(){
     float a,b,c,d,e;
