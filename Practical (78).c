@@ -1,18 +1,34 @@
-#include<stdio.h>
+// Program to Count the Frequency of Each Digit in a Number
+#include <stdio.h>
+
 int main()
 {
-    int i,j,k;
-    for(i=1;i<=5;i++)
+    long long n;
+    int freq[10] = {0}, digit, i;
+
+    printf("Enter a number: ");
+    scanf("%lld", &n);
+
+    if(n < 0)
+        n = -n;
+
+    if(n == 0)
+        freq[0] = 1;
+
+    while(n > 0)
     {
-        for(j=1;j<=5-i;j++)
-        {
-            printf(" ");
-        }
-        for(k=1;k<=i;k++)
-        {
-            printf("*");
-        }
-        printf("\n");
+        digit = n % 10;
+        freq[digit]++;
+        n = n / 10;
     }
+
+    printf("Digit frequencies:\n");
+
+    for(i = 0; i < 10; i++)
+    {
+        if(freq[i] > 0)
+            printf("%d occurs %d times\n", i, freq[i]);
+    }
+
     return 0;
 }
