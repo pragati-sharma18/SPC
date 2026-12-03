@@ -1,3 +1,4 @@
+// Program to Print a Right-Aligned Number Triangle Pattern Using Nested For Loops
 #include<stdio.h>
 int main()
 {
